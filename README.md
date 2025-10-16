@@ -1,0 +1,2 @@
+# dasturim
+vazesrxdtcfvygbuhinjmok,pl.;/',mknjbhgv
